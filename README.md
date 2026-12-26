@@ -8,6 +8,8 @@
 
 [Характеристика:](https://github.com/Stepanova-Anna/practice-nir/blob/main/Характеристика.pdf)
 
+---
+
 [Задание 1.1-1.3 ИСР:](https://github.com/Stepanova-Anna/practice-nir/blob/main/Степанова%20АА%20ИСР%201.1-1.3%20ИВТ%204%20курс.pdf)
 
 [Задание 2. Руководство по установке 1С:](https://github.com/Stepanova-Anna/practice-nir/blob/main/Степанова%20АА_Руководство%20по%20установке%201С.pdf)
